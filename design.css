@@ -1,0 +1,559 @@
+.body-index {
+  margin: 0;
+  font-family: "Tahoma", sans-serif;
+  direction: rtl;
+  background-color: #01546dc8;
+  font-weight: bold;
+
+}
+
+.home-heading {
+  text-align: center;
+  margin: 25px 0;
+  font-weight: 400;
+  color: #ff9900;
+  font-style: bold;
+  font-size: 72px;
+}
+
+
+/* القسم العلوي من الشريط */
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #232f3e;
+  color: white;
+  padding: 10px 20px;
+}
+
+/* اللوقو */
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  color: #ff9900;
+}
+
+/* تنسيقات مكان البحث */
+.search-bar {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  margin: 0 20px;
+}
+
+/* تنسيقات مدخلات البحث */
+.search-bar input {
+  width: 60%;
+  padding: 8px;
+  border: none;
+  border-radius: 0 4px 4px 0;
+}
+
+.search-bar button {
+  padding: 8px 15px;
+  border: none;
+  background-color: #febd69;
+  border-radius: 4px 0 0 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+}
+
+.icons span {
+  cursor: pointer;
+  font-size: 14px;
+  font-size: 20px;
+}
+
+.icons a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.icons a:hover {
+  color: #ff9900;
+}
+
+/* الشريط السفلي للفئات */
+.category-nav {
+  display: flex;
+  justify-content: center;
+  background-color: #37475a;
+  color: white;
+  padding: 10px 0;
+  gap: 30px;
+  font-size: 20px;
+
+
+}
+
+.category-nav-footer {
+  color: white;
+  font-size: 15px;
+  list-style: none;
+}
+
+.category-nav-footer a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+
+.banner-img {
+  width: 100vw;
+  height: 80vh;
+}
+
+.category-nav a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.category-nav a:hover {
+  color: #ff9900;
+}
+
+.header-section2 {
+  text-align: center;
+  margin: 25px 0;
+  font-weight: 400;
+  color: #fe0000;
+}
+
+/* <!-- JAHFمحاذة حجم العناصر  --!> */
+.container {
+  max-width: 1200px;
+  margin: 20px auto;
+  text-align: center;
+
+}
+
+
+.product-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+}
+
+.product-image {
+  padding: 15px;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 5px;
+}
+
+.product-info h3 {
+  margin: 10px 0;
+  color: #003087;
+}
+
+.product-info p {
+  margin: 10px 0;
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.add-to-cart {
+  background-color: #003087;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.add-to-cart:hover {
+  background-color: #002566;
+}
+
+.price {
+  margin: 10px 0;
+}
+
+.original-price {
+  text-decoration: line-through;
+  color: #888;
+  margin-left: 5px;
+}
+
+.sale-price {
+  color: #ff0000;
+  font-weight: bold;
+}
+
+.rating {
+  color: #ff9800;
+  font-size: 14px;
+  margin-right: 70px;
+
+}
+
+/* نهاية حقل المنتج */
+.products {
+  margin: 1%;
+  display: flex;
+  color: #f1f1f1;
+  font-style: bold;
+  gap: 10px;
+}
+
+.products-heading {
+  text-align: center;
+  margin: 25px 0;
+  font-weight: 400;
+}
+
+.products img {
+  width: 160PX;
+  height: 160PX;
+  border-radius: 20px;
+  margin-left: 8px;
+}
+
+.products h1 {
+  font-size: 16px;
+  font-weight: 300;
+  margin: 10px 8px;
+}
+
+.products p {
+  font-size: 10px;
+  font-weight: 200;
+  padding: 10px;
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  background-color: #232f3e;
+  color: white;
+  padding: 25px;
+}
+
+.footer-items li {
+  list-style: none;
+  font-size: 12px;
+  margin: 10px 0;
+}
+
+.footer-n {
+  flex-basis: 100%;
+  color: white;
+  margin-top: 10px;
+  border-radius: 10px;
+  background-color: none;
+  text-align: center;
+}
+
+/* لتغيير لون شريط التمرير في Chrome, Safari, Edge */
+::-webkit-scrollbar {
+  width: 10px;
+  /* عرض الشريط */
+
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  /* لون خلفية المسار */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ff9900;
+  border-radius: 5px;
+  /* جعل الزوايا دائرية */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2a4ee0;
+  /* لون عند التمرير فوق المؤشر */
+}
+
+.body-index {
+  font-family: Arial, sans-serif;
+  direction: rtl;
+  margin: 0;
+  padding: 0;
+  background-color: #e0f7fa;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+
+
+.product-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+}
+
+.product-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 10px;
+}
+
+.discount {
+  background-color: #ff0000;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.product-inf h3 {
+  margin: 10px 0;
+  color: #003087;
+}
+
+.product-inf p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.add-to-cart {
+  background-color: #003087;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.add-to-cart:hover {
+  background-color: #002566;
+}
+
+.price {
+  margin: 10px 0;
+}
+
+.original-price {
+  text-decoration: line-through;
+  color: #888;
+  margin-left: 10px;
+}
+
+.sale-price {
+  color: #ff0000;
+  font-weight: bold;
+}
+
+.rating {
+  color: #ff9800;
+  font-size: 14px;
+}
+
+.rating1 {
+  color: #918282;
+  font-size: 14px;
+}
+
+.footer-items a {
+  text-align: center;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  border: 2px solid #ffffff;
+  font-size: 20px;
+  padding: 10px;
+}
+
+.footer-items a:hover {
+  color: #ff0000;
+}
+
+/* بداية تصميم صفحة تسجيل الدخول */
+.body-login {
+  
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  direction: rtl;
+}
+
+.login-container {
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+
+.login-container-child {
+  width: 450px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #ffffff;
+  border-radius: 10px;
+}
+
+.login-container-child-2 img {
+  width: 450px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.login-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+
+.login-container h2 {
+  margin-bottom: 15px;
+  text-align: center;
+  color: #333;
+}
+
+.login-container-child label {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.login-container-child input {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+  font-size: 16px;
+}
+
+.login-container button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.login-container button:hover {
+  background-color: #002566;
+}
+
+.signup-para {
+  font-weight: 200;
+  font-size: 12px;
+  margin-top: 15px;
+}
+.signup-para a {
+  color: #3498db;
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .image-box img,
+  .form-box {
+    width: 100%;
+    height: auto;
+  }
+}
+/* نهاية تصميم صفحة الدخول */
+.body-signup {
+    direction: rtl;
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 110vh;
+}
+
+
+.signup-para{
+    font-weight: 200;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+/* الللغة */
+/* تنسيق العنصر html-lu */
+#languageSwitcher {
+  color: #ffffff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  background-color:#232f3e;
+  cursor: pointer;
+}
